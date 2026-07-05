@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Tracker</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="function.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>What's the focus today?</h1>
+        <p id="date-display"></p>
+      </header>
+
+      <form id="task-form" class="input-section">
+        <input
+          type="text"
+          id="task-input"
+          placeholder="Add a new mission..."
+          aria-label="Task description"
+        />
+        <input type="time" id="task-time" aria-label="Task time" />
+        <button id="add-btn" type="submit">Add Task</button>
+      </form>
+
+      <ul id="task-list"></ul>
+    </div>
+
+    <!-- For completion effects-->
+    <div id="confetti-container"></div>
+  </body>
+</html>
